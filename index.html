@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pure CSS Lab - Master Dashboard</title>
+  
+  <!-- Usamos a fonte Nasalization que você já tem na pasta 01 para o título principal -->
+  <style>
+    @font-face {
+      font-family: 'Nasalization';
+      src: url('./01-menu/assets/fonts/nasalization.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #060709;
+      color: #bdc5d1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .dashboard-title {
+      font-family: 'Nasalization', sans-serif;
+      font-size: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+      color: #00c3ff;
+      text-shadow: 0 0 10px rgba(0, 195, 255, 0.2);
+      margin-bottom: 30px;
+      text-align: center;
+      letter-spacing: 0.1em;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .lab-link {
+      font-family: 'Nasalization', sans-serif;
+      font-size: 0.8rem;
+      color: #5b667a;
+      background-color: #0e1014;
+      border: 1px solid #171b26;
+      border-radius: 6px;
+      padding: 15px;
+      text-align: center;
+      text-decoration: none;
+      transition: all 0.15s ease-in-out;
+    }
+
+    .lab-link:hover {
+      color: #ffffff;
+      border-color: #00c3ff;
+      background-color: rgba(0, 195, 255, 0.05);
+      box-shadow: 0 0 12px rgba(0, 195, 255, 0.15);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="dashboard-title">LAB ROUTER MATRIX</h1>
+
+  <div class="menu-grid">
+    <a href="./01-menu/" class="lab-link">01 / BASE RADIO</a>
+    <a href="./02-menu/" class="lab-link">02 / OLED MATRIX</a>
+    <a href="./03-menu/" class="lab-link">03 / ASYMMETRIC</a>
+    <a href="./04-menu/" class="lab-link">04 / HBG DRAWER</a>
+    <a href="./05-menu/" class="lab-link">05 / SILICONE RGB</a>
+    <a href="./06-menu/" class="lab-link">06 / CHROME TOGGLE</a>
+    <a href="./07-menu/" class="lab-link">07 / GLASSMORPHISM</a>
+    <a href="./08-menu/" class="lab-link">08 / SCROLL MATRIX</a>
+    <a href="./09-menu/" class="lab-link">09 / CONSOLE FADER</a>
+    <a href="./10-menu/" class="lab-link">10 / MASTER VU</a>
+  </div>
+
+</body>
+</html>
