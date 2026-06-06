@@ -1,0 +1,30 @@
+@layer resets {
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  @layer resets {
+    body {
+      /* Toda a página por padrão terá o texto limpo e legível */
+      font-family: var(--font-body); 
+      background-color: var(--rack-bg);
+      color: var(--text-body);
+    }
+  }
+  
+
+
+  body {
+    font-family: var(--font-base);
+    background-color: var(--rack-bg);
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: 0.08em;
+  }
+
+  ul {
+    list-style: none;
+  }
+}

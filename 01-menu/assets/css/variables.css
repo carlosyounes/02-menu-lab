@@ -1,0 +1,42 @@
+
+
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+/* ==========================================================================
+   FONT REGISTRATION (Path calculated relative to assets/css/ directory)
+   ========================================================================== */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Color Palette */
+    --rack-bg: #0b0c0e;
+    --metal-dark: #16171a;
+    --metal-light: #24262b;
+    --text-muted: #8e94a0;
+    --text-body: #d0d5e0; /* Um branco levemente acinzentado para não ofuscar a leitura */
+    
+    /* Digital Signal Indicator (LED) */
+    --led-off: #250000;
+    --led-on: #ff2d55;
+    --led-glow: rgba(255, 45, 85, 0.4);
+
+    /* Typography Separation */
+    --font-display: 'Nasalization', system-ui, -apple-system, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    
+    /* Fluid Design System Tokens via clamp() */
+    --font-size-btn: clamp(0.75rem, 0.65rem + 0.3vw, 0.875rem);
+    --space-panel: clamp(0.5rem, 1.5vh, 1.2rem) clamp(1rem, 5vw, 2.5rem);
+    
+    /* Mechanical Interaction Constants */
+    --transition-click: 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}

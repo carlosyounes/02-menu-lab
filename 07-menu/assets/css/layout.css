@@ -1,0 +1,100 @@
+@layer layout {
+  /* Ambient glowing vector sphere behind the menu */
+  .ambient-glow {
+    position: fixed;
+    top: -150px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: clamp(300px, 60vw, 800px);
+    height: 300px;
+    background: radial-gradient(circle, rgba(0,240,255,0.15) 0%, rgba(255,45,85,0.05) 50%, transparent 100%);
+    filter: blur(40px);
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .app-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Glassmorphism Header */
+  .glass-head {
+    width: 100%;
+    background-color: var(--glass-surface);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 0.9rem clamp(1rem, 5vw, 2.5rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Mobile-First Hidden Drawer Panel */
+  .glass-nav {
+    position: fixed;
+    top: 0;
+    left: -100%; /* Hidden off-screen left by default */
+    width: 290px;
+    height: 100vh;
+    background-color: rgba(10, 12, 18, 0.95);
+    border-right: 1px solid var(--glass-border);
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    z-index: 200;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transition: left var(--transition-drawer);
+    box-shadow: 20px 0 40px rgba(0,0,0,0.8);
+  }
+
+  .glass-strips {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  /* Core Data Viewport Container */
+  .glass-viewport {
+    flex-grow: 1;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    padding: clamp(2rem, 8vh, 4.5rem) clamp(1rem, 5vw, 2.5rem);
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 320px;
+  }
+
+  /* All blocks occupy the exact same space (overlapping) */
+  .telemetry-block {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity var(--transition-glass), transform var(--transition-glass);
+  }
+
+  .telemetry-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.15rem);
+    line-height: 1.7;
+    text-align: justify;
+  }
+}

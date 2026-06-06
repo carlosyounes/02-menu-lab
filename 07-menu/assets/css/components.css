@@ -1,0 +1,180 @@
+@layer components {
+  .drawer-input, .matrix-radio {
+    display: none;
+  }
+
+  /* Identity Branding */
+  .glass-brand {
+    font-family: var(--font-display);
+    font-size: clamp(1.15rem, 0.95rem + 0.5vw, 1.45rem);
+    color: var(--laser-cyan);
+    letter-spacing: 0.15em;
+    text-shadow: 0 0 10px var(--cyan-glow);
+  }
+
+  .nav-branding {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--text-muted);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding-bottom: 0.5rem;
+  }
+
+  /* Viewport Titles */
+  .telemetry-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 0.9rem + 1.5vw, 1.75rem);
+    color: var(--laser-magenta);
+    text-shadow: 0 0 12px var(--magenta-glow);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+  }
+
+  /* Pure CSS Hamburger Control Trigger */
+  .hbg-trigger {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    z-index: 150;
+  }
+
+  .hbg-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+  }
+
+  .hbg-icon::before, .hbg-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+    transition: transform 0.25s;
+  }
+
+  .hbg-icon::before { top: -6px; }
+  .hbg-icon::after { bottom: -6px; }
+
+  /* Drawer Inside Close Button Trigger */
+  .nav-close-btn {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    color: var(--laser-magenta);
+    cursor: pointer;
+    text-align: right;
+    margin-top: -1.5rem;
+  }
+
+  /* ==========================================================================
+     GLASS BUTTON DESIGN (Default Translucent State)
+     ========================================================================== */
+  .glass-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    color: var(--text-muted);
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    padding: 0.7rem 1rem;
+    display: block;
+    text-align: center;
+    transition: all var(--transition-glass);
+  }
+
+  .glass-btn:hover {
+    color: #ffffff;
+    background-color: rgba(0, 240, 255, 0.04);
+    border-color: rgba(0, 240, 255, 0.3);
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.1);
+  }
+
+  /* ==========================================================================
+     DRAWER SLIDE RUNTIME (CHECKBOX MECHANICS)
+     ========================================================================== */
+  .drawer-input:checked ~ .glass-head .glass-nav {
+    left: 0;
+  }
+
+  .drawer-input:checked ~ .glass-head .hbg-trigger .hbg-icon {
+    background-color: transparent;
+  }
+  .drawer-input:checked ~ .glass-head .hbg-trigger .hbg-icon::before {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .drawer-input:checked ~ .glass-head .hbg-trigger .hbg-icon::after {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  /* ==========================================================================
+     BACKLIGHT IGNITION LATCH (RADIO MECHANICS)
+     ========================================================================== */
+  #ch-01:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(1) .glass-btn,
+  #ch-02:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(2) .glass-btn,
+  #ch-03:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(3) .glass-btn,
+  #ch-04:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(4) .glass-btn,
+  #ch-05:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(5) .glass-btn,
+  #ch-06:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(6) .glass-btn,
+  #ch-07:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(7) .glass-btn,
+  #ch-08:checked ~ .glass-head .glass-nav .glass-strips li:nth-child(8) .glass-btn {
+    color: #ffffff;
+    background: linear-gradient(135deg, rgba(255, 45, 85, 0.25) 0%, rgba(10, 14, 24, 0.6) 100%);
+    border-color: var(--glass-border-active);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.1), 0 0 15px var(--magenta-glow);
+    font-weight: bold;
+  }
+
+  /* Signal Matrix Viewport Routing */
+  #ch-01:checked ~ .glass-viewport .block-01,
+  #ch-02:checked ~ .glass-viewport .block-02,
+  #ch-03:checked ~ .glass-viewport .block-03,
+  #ch-04:checked ~ .glass-viewport .block-04,
+  #ch-05:checked ~ .glass-viewport .block-05,
+  #ch-06:checked ~ .glass-viewport .block-06,
+  #ch-07:checked ~ .glass-viewport .block-07,
+  #ch-08:checked ~ .glass-viewport .block-08 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* ==========================================================================
+     DESKTOP ENGINE UPGRADE: SAFE BAR RESET FOR LARGE MONITORS
+     ========================================================================== */
+  @media (min-width: 60rem) { /* >= 960px */
+    .hbg-trigger, .nav-close-btn, .nav-branding {
+      display: none !important;
+    }
+
+    .glass-nav {
+      position: static;
+      width: auto;
+      height: auto;
+      background-color: transparent;
+      border-right: none;
+      padding: 0;
+      box-shadow: none;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
+
+    .glass-strips {
+      flex-direction: row;
+      gap: 0.4rem;
+    }
+
+    .glass-btn {
+      padding: 0.5rem 0.8rem;
+    }
+  }
+}

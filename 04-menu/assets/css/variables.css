@@ -1,0 +1,33 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Studio Carbon & Violet Laser Glow Palette */
+    --studio-bg: #090a0d;
+    --panel-dark: #12141c;
+    --panel-light: #191b24;
+    --panel-border: #242836;
+    --laser-violet: #af52de;
+    --laser-glow: rgba(175, 82, 222, 0.3);
+    --text-muted: #6e758a;
+    --text-body: #c1c9db;
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, -apple-system, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* Fluid System Tokens */
+    --font-size-btn: clamp(0.75rem, 0.65rem + 0.3vw, 0.85rem);
+    --transition-drawer: 0.35s cubic-bezier(0.25, 1, 0.5, 1); /* Ultra smooth slide ease */
+    --transition-click: 0.1s linear;
+  }
+}

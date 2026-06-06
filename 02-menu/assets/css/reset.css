@@ -1,0 +1,19 @@
+@layer resets {
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--oled-bg);
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: 0.02em;
+  }
+
+  ul {
+    list-style: none;
+  }
+}

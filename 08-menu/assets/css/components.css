@@ -1,0 +1,168 @@
+/* ==========================================================================
+   COMPONENTS ENGINE & LATCH MATRIX (High Sierra Core)
+   ========================================================================== */
+   .drawer-input, .matrix-radio {
+    display: none !important;
+  }
+  
+  /* Brands and Markings */
+  .scroll-brand {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: #ffffff;
+    letter-spacing: 0.12em;
+  }
+  
+  .nav-branding {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-scrolled);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .manual-title {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ice-cyan);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+  }
+  
+  /* Hamburger Asset */
+  .hbg-trigger {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  
+  .hbg-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+  }
+  
+  .hbg-icon::before, .hbg-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+  }
+  .hbg-icon::before { top: -6px; }
+  .hbg-icon::after { bottom: -6px; }
+  
+  .nav-close-btn {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    color: var(--ice-cyan);
+    cursor: pointer;
+    text-align: right;
+    margin-top: -30px;
+    margin-bottom: 20px;
+  }
+  
+  /* Mechanical Button Strip Layout */
+  .scroll-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    color: var(--text-muted);
+    background-color: #11141c;
+    border: 1px solid var(--border-scrolled);
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px 12px;
+    display: block;
+    text-align: center;
+    transition: background-color 0.1s linear, color 0.1s linear;
+  }
+  
+  .scroll-btn:hover {
+    color: #ffffff;
+    border-color: var(--text-muted);
+  }
+  
+  /* ==========================================================================
+       MOBILE INTERACTION GATES (CHECKBOX)
+       ========================================================================== */
+  .drawer-input:checked ~ .scroll-head .scroll-nav {
+    left: 0;
+  }
+  
+  /* ==========================================================================
+       STABLE RADIO LATCH ENGINE (TRAVAMENTO DOS BOTÕES)
+       ========================================================================== */
+  #ch-01:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(1) .scroll-btn,
+  #ch-02:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(2) .scroll-btn,
+  #ch-03:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(3) .scroll-btn,
+  #ch-04:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(4) .scroll-btn,
+  #ch-05:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(5) .scroll-btn,
+  #ch-06:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(6) .scroll-btn,
+  #ch-07:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(7) .scroll-btn,
+  #ch-08:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(8) .scroll-btn,
+  #ch-01:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(1) .scroll-btn,
+  #ch-02:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(2) .scroll-btn,
+  #ch-03:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(3) .scroll-btn,
+  #ch-04:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(4) .scroll-btn,
+  #ch-05:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(5) .scroll-btn,
+  #ch-06:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(6) .scroll-btn,
+  #ch-07:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(7) .scroll-btn,
+  #ch-08:checked ~ .scroll-head .scroll-nav .scroll-strips li:nth-child(8) .scroll-btn {
+    color: #ffffff !important;
+    background-color: rgba(0, 195, 255, 0.15) !important;
+    border-color: var(--ice-cyan) !important;
+    font-weight: bold;
+  }
+  
+  /* ==========================================================================
+       STABLE TEXT ROUTING ENGINE (ACENDIMENTO DOS TEXTOS)
+       ========================================================================== */
+  #ch-01:checked ~ .manual-layout .block-01,
+  #ch-02:checked ~ .manual-layout .block-02,
+  #ch-03:checked ~ .manual-layout .block-03,
+  #ch-04:checked ~ .manual-layout .block-04,
+  #ch-05:checked ~ .manual-layout .block-05,
+  #ch-06:checked ~ .manual-layout .block-06,
+  #ch-07:checked ~ .manual-layout .block-07,
+  #ch-08:checked ~ .manual-layout .block-08 {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  
+  /* ==========================================================================
+       DESKTOP ENGINE UPGRADE
+       ========================================================================== */
+  @media (min-width: 60rem) {
+    .hbg-trigger, .nav-close-btn, .nav-branding {
+      display: none !important;
+    }
+  
+    .scroll-nav {
+      position: static !important;
+      width: auto !important;
+      height: auto !important;
+      background-color: transparent !important;
+      border-right: none !important;
+      padding: 0 !important;
+    }
+  
+    .scroll-strips {
+      flex-direction: row !important;
+      gap: 6px !important;
+    }
+  
+    .scroll-btn {
+      padding: 6px 10px !important;
+    }
+  }
+  

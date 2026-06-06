@@ -1,0 +1,110 @@
+@layer components {
+  .pad-input {
+    display: none;
+  }
+
+  /* Hardware Branding - Nasalization Exception */
+  .pad-brand {
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 0.9rem + 0.5vw, 1.35rem);
+    color: var(--text-muted);
+    letter-spacing: 0.12em;
+  }
+
+  /* Display Titles - Nasalization Exception */
+  .pad-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 0.9rem + 1.5vw, 1.8rem);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+  }
+
+  /* Independent Title Text Glow Mapping */
+  .title--red { color: var(--clr-red-on); text-shadow: 0 0 10px var(--glow-red); }
+  .title--amber { color: var(--clr-amber-on); text-shadow: 0 0 10px var(--glow-amber); }
+  .title--green { color: var(--clr-green-on); text-shadow: 0 0 10px var(--glow-green); }
+  .title--blue { color: var(--clr-blue-on); text-shadow: 0 0 10px var(--glow-blue); }
+
+  /* ==========================================================================
+     SILICONE PAD HARDWARE DESIGN (Default Released / Dim State)
+     ========================================================================== */
+  .pad-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    cursor: pointer;
+    user-select: none;
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    display: block;
+    text-align: center;
+    position: relative;
+    border: 1px solid #090a0d;
+    transition: all var(--transition-silicone);
+    
+    /* Efeito de Borracha de Silicone Fosca (Sombra interna suave e relevo para fora) */
+    box-shadow: 
+      inset 0 1px 1px rgba(255, 255, 255, 0.05),
+      inset 0 -3px 3px rgba(0, 0, 0, 0.4),
+      0 4px 6px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Mapeamento de cor fosca para quando o LED interno está apagado (Dimmed) */
+  .pad-btn--red { background-color: var(--clr-red-off); color: #ff859a; }
+  .pad-btn--amber { background-color: var(--clr-amber-off); color: #ffd085; }
+  .pad-btn--green { background-color: var(--clr-green-off); color: #85ff9e; }
+  .pad-btn--blue { background-color: var(--clr-blue-off); color: #85bfff; }
+
+  /* Feedback de pressão mecânica ao pressionar com o mouse */
+  .pad-btn:active {
+    transform: translateY(1px);
+  }
+
+  /* ==========================================================================
+     TACTILE LATCH MATRIX: Backlight Ignition and Pad Compression
+     ========================================================================== */
+  
+  /* Pad 1: RED Activation */
+  #pad-ch1:checked ~ .pad-header .pad-menu li:nth-child(1) .pad-btn {
+    background-color: var(--clr-red-on);
+    color: #ffffff;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.5), 0 0 15px var(--glow-red);
+    transform: translateY(2px);
+  }
+
+  /* Pad 2: AMBER Activation */
+  #pad-ch2:checked ~ .pad-header .pad-menu li:nth-child(2) .pad-btn {
+    background-color: var(--clr-amber-on);
+    color: #vertical;
+    color: #ffffff;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.5), 0 0 15px var(--glow-amber);
+    transform: translateY(2px);
+  }
+
+  /* Pad 3: GREEN Activation */
+  #pad-ch3:checked ~ .pad-header .pad-menu li:nth-child(3) .pad-btn {
+    background-color: var(--clr-green-on);
+    color: #ffffff;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.5), 0 0 15px var(--glow-green);
+    transform: translateY(2px);
+  }
+
+  /* Pad 4: BLUE Activation */
+  #pad-ch4:checked ~ .pad-header .pad-menu li:nth-child(4) .pad-btn {
+    background-color: var(--clr-blue-on);
+    color: #ffffff;
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.5), 0 0 15px var(--glow-blue);
+    transform: translateY(2px);
+  }
+
+  /* ==========================================================================
+     DISPLAY CONTENT MATRIX ROUTING
+     ========================================================================== */
+  #pad-ch1:checked ~ .pad-display .block-ch1,
+  #pad-ch2:checked ~ .pad-display .block-ch2,
+  #pad-ch3:checked ~ .pad-display .block-ch3,
+  #pad-ch4:checked ~ .pad-display .block-ch4 {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 04 - Hybrid Drawer</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- MASTER CONTAINER -->
+  <div class="app-container">
+    
+    <!-- 1. The Global Checkbox to handle Mobile Drawer open/close state -->
+    <input type="checkbox" id="toggle-drawer" class="drawer-check">
+
+    <!-- 2. The Radio Buttons handling the Active Page/Channel states -->
+    <input type="radio" id="ch-1" name="console-group" class="page-input" checked>
+    <input type="radio" id="ch-2" name="console-group" class="page-input">
+    <input type="radio" id="ch-3" name="console-group" class="page-input">
+    <input type="radio" id="ch-4" name="console-group" class="page-input">
+    <input type="radio" id="ch-5" name="console-group" class="page-input">
+    <input type="radio" id="ch-6" name="console-group" class="page-input">
+
+    <!-- HEADER / NAVIGATION STRIP -->
+    <header class="main-header">
+      <div class="header-logo">STUDIO-X</div>
+      
+      <!-- Hamburger Button: Toggles the checkbox (Visible only on mobile) -->
+      <label for="toggle-drawer" class="hamburger-btn" aria-label="Toggle Menu">
+        <span class="bar-icon"></span>
+      </label>
+
+      <!-- NAVIGATION MENU (Transforms into a Drawer slide-out on Mobile) -->
+      <nav class="nav-drawer">
+        <!-- Close trigger overlay for better UX inside the drawer -->
+        <label for="toggle-drawer" class="drawer-close">✕ CLOSE</label>
+        
+        <ul class="menu-list">
+          <li><label for="ch-1" class="menu-btn">TRACKS</label></li>
+          <li><label for="ch-2" class="menu-btn">MIXER</label></li>
+          <li><label for="ch-3" class="menu-btn">PLUGINS</label></li>
+          <li><label for="ch-4" class="menu-btn">ROUTING</label></li>
+          <li><label for="ch-5" class="menu-btn">METERS</label></li>
+          <li><label for="ch-6" class="menu-btn">EXPORT</label></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENT TELEMETRY STACK -->
+    <main class="content-display">
+      
+      <article class="content-block block-ch1">
+        <h1 class="content-title">MULTI-TRACK TIMELINE</h1>
+        <p>Telemetry output channel 01 active. Digital multi-track sequencing is operational. This framework scales up to heavy session loads by isolating view rendering layers directly into GPU threads. Linear text flow matches pristine technical instrumentation view models.</p>
+      </article>
+
+      <article class="content-block block-ch2">
+        <h1 class="content-title">CONSOLE MIXER ENGINE</h1>
+        <p>Telemetry output channel 02 active. Virtual summing bus active with infinite headroom parameters. Layout calculations execute instantly upon channel strip target latching, preventing frame-rate variance and block processing buffer underuns.</p>
+      </article>
+
+      <article class="content-block block-ch3">
+        <h1 class="content-title">DSP PLUGINS RACK</h1>
+        <p>Telemetry output channel 03 active. Real-time audio digital signal processors connected. Fluid system constraints governed by architectural clamping mathematical boundaries, guaranteeing total responsiveness from mobile to target monitoring arrays.</p>
+      </article>
+
+      <article class="content-block block-ch4">
+        <h1 class="content-title">MATRIX SIGNAL ROUTING</h1>
+        <p>Telemetry output channel 04 active. Multi-channel patch-bay grid online. State switching mechanisms remain completely scriptless, bound physically to hardware input triggers mapped at system level, maximizing raw computing efficiency.</p>
+      </article>
+
+      <article class="content-block block-ch5">
+        <h1 class="content-title">ANALOG METERING MATRIX</h1>
+        <p>Telemetry output channel 05 active. Phase correlation and peak program level instrumentation active. Technical content layout guarantees text block alignment, presenting unified geometric manuals matching high-end hardware styling standards.</p>
+      </article>
+
+      <article class="content-block block-ch6">
+        <h1 class="content-title">MASTER EXPORT PIPELINE</h1>
+        <p>Telemetry output channel 06 active. Multi-format rendering engine ready for deployment. The fully static execution layer completely protects system resources, avoiding garbage collection cycles and allowing dedicated memory space for audio tasks.</p>
+      </article>
+
+    </main>
+  </div>
+
+</body>
+</html>

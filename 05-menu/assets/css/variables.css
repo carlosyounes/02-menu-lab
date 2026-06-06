@@ -1,0 +1,35 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Machine Chassis Palette */
+    --hardware-bg: #07080a;
+    --chassis-dark: #101115;
+    --chassis-border: #1a1c23;
+    --text-muted: #5e6573;
+    --text-body: #b9c1d0;
+
+    /* RGB BACKLIGHT COLOR MATRICES (Off vs On states) */
+    --clr-red-off: #3a0e14;   --clr-red-on: #ff2d55;     --glow-red: rgba(255, 45, 85, 0.4);
+    --clr-amber-off: #3a220e; --clr-amber-on: #ff9f0a;   --glow-amber: rgba(255, 159, 10, 0.4);
+    --clr-green-off: #0e3a1a; --clr-green-on: #34c759;   --glow-green: rgba(52, 199, 89, 0.4);
+    --clr-blue-off: #0e1e3a;  --clr-blue-on: #007aff;    --glow-blue: rgba(0, 122, 255, 0.4);
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* System Tokens */
+    --font-size-btn: clamp(0.75rem, 0.65rem + 0.35vw, 0.85rem);
+    --transition-silicone: 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}

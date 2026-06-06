@@ -1,0 +1,76 @@
+@layer layout {
+  /* Centralization viewport engine for big and small screens */
+  .oled-interface {
+    min-height: 100vh;
+    display: grid;
+    place-items: center; /* Perfeitamente centralizado em telas grandes e pequenas */
+    padding: clamp(0.5rem, 2vh, 1.5rem);
+    background-color: var(--oled-bg);
+  }
+
+  .oled-nav {
+    width: 100%;
+    max-width: 900px; /* Chassis limite seguro no desktop */
+    background-color: var(--oled-surface);
+    border: 1px solid var(--oled-border);
+    border-radius: 8px;
+    padding: clamp(1rem, 3vh, 2rem);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.5rem, 5vh, 3.5rem);
+  }
+
+  .oled-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed var(--oled-border);
+    padding-bottom: 1rem;
+  }
+
+  /* Responsive layout matrix with zero media queries */
+  .oled-menu {
+    display: flex;
+    gap: 0.25rem;
+    flex-basis: clamp(280px, (520px - 100%) * 999, 100%);
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  /* Content Core - The stack container */
+  .oled-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 220px; /* Garante que a tela não mude de tamanho de forma abrupta */
+  }
+
+  /* All blocks occupy the exact same grid space (overlapping) */
+  .content-block {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    
+    /* Estado inicial: Escondido visualmente */
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.98);
+    transition: opacity var(--transition-oled), transform var(--transition-oled);
+  }
+
+  /* Justified structure for pristine technical layout */
+  .content-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.15rem);
+    line-height: 1.65;
+    text-align: justify;
+  }
+}

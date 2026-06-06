@@ -1,0 +1,33 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Vintage Studio Chassis & Warm Amber Glow */
+    --console-bg: #090a0c;
+    --metal-plate: #1a1c22;
+    --metal-trim: #282c35;
+    --metal-border: #383e4a;
+    --amber-lamp: #ff9500;
+    --amber-glow: rgba(255, 149, 0, 0.4);
+    --text-muted: #656d7d;
+    --text-body: #cfd6e0;
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* System Sizing Variables */
+    --font-size-btn: clamp(0.72rem, 0.62rem + 0.35vw, 0.82rem); /* Slightly optimized for 8 buttons */
+    --transition-drawer: 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-switch: 0.14s cubic-bezier(0.25, 0.8, 0.25, 1);
+  }
+}

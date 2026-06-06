@@ -1,0 +1,191 @@
+@layer components {
+  /* Suppress engine controls */
+  .drawer-input, .matrix-radio {
+    display: none;
+  }
+
+  /* Console Markings - Nasalization Exception */
+  .console-brand, .nav-branding {
+    font-family: var(--font-display);
+    font-size: clamp(1.15rem, 0.95rem + 0.5vw, 1.45rem);
+    color: #ffffff;
+    letter-spacing: 0.15em;
+    text-shadow: -1px -1px 0 #000;
+  }
+
+  /* Text Display Headers - Nasalization Exception */
+  .telemetry-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 0.9rem + 1.5vw, 1.75rem);
+    color: var(--amber-lamp);
+    text-shadow: 0 0 12px var(--amber-glow);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+  }
+
+  /* Pure CSS Hamburger Control (Lines Asset) */
+  .hbg-trigger {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .hbg-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+  }
+
+  .hbg-icon::before, .hbg-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+    transition: transform 0.25s;
+  }
+
+  .hbg-icon::before { top: -6px; }
+  .hbg-icon::after { bottom: -6px; }
+
+  /* Mobile Drawer Inside Controls */
+  .nav-branding {
+    font-size: 1rem;
+    color: var(--text-muted);
+    border-bottom: 2px solid var(--metal-trim);
+    padding-bottom: 0.5rem;
+  }
+
+  .nav-close-btn {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    color: var(--amber-lamp);
+    cursor: pointer;
+    text-align: right;
+    margin-top: -1.5rem;
+  }
+
+  /* ==========================================================================
+     HEAVY MECHANICAL TOGGLE SWITCH DESIGN (Extreme 3D Released State)
+     ========================================================================== */
+  .switch-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    color: var(--text-muted);
+    cursor: pointer;
+    user-select: none;
+    padding: 0.8rem 1.1rem;
+    border-radius: 4px;
+    display: block;
+    text-align: center;
+    border: 1px solid #101115;
+    
+    /* Gradiente cromado de alavanca de metal escovado */
+    background: linear-gradient(180deg, #424754 0%, #282b33 45%, #181a1f 50%, #20232a 100%);
+    
+    /* Sombra projetada massiva que salta o botão para fora da tela */
+    box-shadow: 
+      inset 0 1px 0 rgba(255,255,255,0.2),
+      0 6px 10px rgba(0,0,0,0.5), 
+      0 2px 4px rgba(0,0,0,0.4);
+      
+    transition: all var(--transition-switch);
+  }
+
+  .switch-btn:hover {
+    color: #ffffff;
+  }
+
+  /* ==========================================================================
+     DRAWER SLIDE CAPTURE (CHECKBOX)
+     ========================================================================== */
+  .drawer-input:checked ~ .console-head .console-nav {
+    left: 0;
+  }
+
+  .drawer-input:checked ~ .console-head .hbg-trigger .hbg-icon {
+    background-color: transparent;
+  }
+  .drawer-input:checked ~ .console-head .hbg-trigger .hbg-icon::before {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .drawer-input:checked ~ .console-head .hbg-trigger .hbg-icon::after {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  /* ==========================================================================
+     RADICAL LATCH SYSTEM: DEEP BUTTON COMPRESSION (RADIO STATE)
+     ========================================================================== */
+  #ch-01:checked ~ .console-head .console-strips li:nth-child(1) .switch-btn,
+  #ch-02:checked ~ .console-head .console-strips li:nth-child(2) .switch-btn,
+  #ch-03:checked ~ .console-head .console-strips li:nth-child(3) .switch-btn,
+  #ch-04:checked ~ .console-head .console-strips li:nth-child(4) .switch-btn,
+  #ch-05:checked ~ .console-head .console-strips li:nth-child(5) .switch-btn,
+  #ch-06:checked ~ .console-head .console-strips li:nth-child(6) .switch-btn,
+  #ch-07:checked ~ .console-head .console-strips li:nth-child(7) .switch-btn,
+  #ch-08:checked ~ .console-head .console-strips li:nth-child(8) .switch-btn {
+    color: var(--amber-lamp);
+    
+    /* Inverte o perfil reflexivo de metal do botão afundado */
+    background: linear-gradient(180deg, #101114 0%, #1c1e24 60%, #2d313a 100%);
+    
+    /* Destrói a sombra para fora e injeta uma cavidade interna escura profunda */
+    box-shadow: 
+      inset 0 6px 12px rgba(0,0,0,0.85),
+      inset 0 1px 2px rgba(0,0,0,0.7),
+      0 1px 0 rgba(255,255,255,0.05);
+      
+    /* Empurra o botão agressivamente em 6 pixels para baixo */
+    transform: translateY(6px);
+    text-shadow: 0 0 8px var(--amber-glow);
+  }
+
+  /* Page Router Latch */
+  #ch-01:checked ~ .console-viewport .block-01,
+  #ch-02:checked ~ .console-viewport .block-02,
+  #ch-03:checked ~ .console-viewport .block-03,
+  #ch-04:checked ~ .console-viewport .block-04,
+  #ch-05:checked ~ .console-viewport .block-05,
+  #ch-06:checked ~ .console-viewport .block-06,
+  #ch-07:checked ~ .console-viewport .block-07,
+  #ch-08:checked ~ .console-viewport .block-08 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* ==========================================================================
+     DESKTOP ADAPTABILITY UPGRADE: RESTORING THE 8-BUTTON RACK STRIP
+     ========================================================================== */
+  @media (min-width: 60rem) { /* >= 960px (Expands header for 8 large buttons) */
+    .hbg-trigger, .nav-close-btn, .nav-branding {
+      display: none !important;
+    }
+
+    .console-nav {
+      position: static;
+      width: auto;
+      height: auto;
+      background-color: transparent;
+      border-right: none;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    .console-strips {
+      flex-direction: row; /* Alinha a régua com as 8 alavancas de metal lado a lado */
+      gap: 0.5rem;
+    }
+
+    .switch-btn {
+      padding: 0.5rem 0.85rem;
+    }
+  }
+}

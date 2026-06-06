@@ -1,0 +1,84 @@
+@layer layout {
+  .app-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Main Instrument Top Header */
+  .console-head {
+    width: 100%;
+    background-color: var(--metal-plate);
+    border-bottom: 3px solid #000;
+    padding: 1rem clamp(1rem, 5vw, 2.5rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+
+  /* Hide close button on desktop stream */
+  .nav-close-btn, .nav-branding {
+    display: none;
+  }
+
+  /* Mobile-First: Hidden slide-out rack panel (Left hidden) */
+  .console-nav {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 290px;
+    height: 100vh;
+    background-color: var(--metal-plate);
+    border-right: 3px solid #000;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    z-index: 200;
+    transition: left var(--transition-drawer);
+    box-shadow: 25px 0 50px rgba(0,0,0,0.7);
+  }
+
+  .console-strips {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  /* Core Data Viewport Monitor */
+  .console-viewport {
+    flex-grow: 1;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    padding: clamp(2rem, 8vh, 4.5rem) clamp(1rem, 5vw, 2.5rem);
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 320px;
+  }
+
+  .telemetry-block {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity var(--transition-switch), transform var(--transition-switch);
+  }
+
+  .telemetry-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.15rem);
+    line-height: 1.7;
+    text-align: justify;
+  }
+}

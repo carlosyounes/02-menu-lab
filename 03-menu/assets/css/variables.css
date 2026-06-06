@@ -1,0 +1,35 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+/* ==========================================================================
+   FONT REGISTRATION (Path calculated relative to assets/css/ directory)
+   ========================================================================== */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Solid State Slate & Amber Signal Palette */
+    --console-bg: #0f1013;
+    --panel-dark: #17191d;
+    --panel-light: #22252a;
+    --panel-border: #2c3037;
+    --amber-led: #ff9f0a; /* Clássico indicador âmbar/laranja de console vintage */
+    --amber-glow: rgba(255, 159, 10, 0.25);
+    --text-muted: #727b8a;
+    --text-body: #ccd2db;
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, -apple-system, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* Fluid Tokens */
+    --font-size-btn: clamp(0.75rem, 0.65rem + 0.3vw, 0.85rem);
+    --transition-mechanical: 0.15s cubic-bezier(0.25, 0.8, 0.25, 1);
+  }
+}

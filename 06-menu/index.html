@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 06 - Extreme Mechanical Console</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- APP MATRIX WRAPPER -->
+  <div class="app-wrapper">
+    
+    <!-- Global Drawer Trigger for Mobile Toggle -->
+    <input type="checkbox" id="menu-drawer-trigger" class="drawer-input">
+
+    <!-- 8-Channel Hardware State Machine -->
+    <input type="radio" id="ch-01" name="console-strip" class="matrix-radio" checked>
+    <input type="radio" id="ch-02" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-03" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-04" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-05" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-06" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-07" name="console-strip" class="matrix-radio">
+    <input type="radio" id="ch-08" name="console-strip" class="matrix-radio">
+
+    <!-- MASTER CONSOLE CONTROL HEAD -->
+    <header class="console-head">
+      <div class="console-brand">VINTAGE-8</div>
+      
+      <!-- Hamburger Toggle Icon for Mobile -->
+      <label for="menu-drawer-trigger" class="hbg-trigger" aria-label="Open Navigation Console">
+        <span class="hbg-icon"></span>
+      </label>
+
+      <!-- NAVIGATION STRIP / GAVETA SIDEBAR -->
+      <nav class="console-nav">
+        <div class="nav-branding">MENU ROUTER</div>
+        <label for="menu-drawer-trigger" class="nav-close-btn">✕ DISENGAGE</label>
+        
+        <ul class="console-strips">
+          <li><label for="ch-01" class="switch-btn">INPUT 1</label></li>
+          <li><label for="ch-02" class="switch-btn">INPUT 2</label></li>
+          <li><label for="ch-03" class="switch-btn">INPUT 3</label></li>
+          <li><label for="ch-04" class="switch-btn">INPUT 4</label></li>
+          <li><label for="ch-05" class="switch-btn">INPUT 5</label></li>
+          <li><label for="ch-06" class="switch-btn">INPUT 6</label></li>
+          <li><label for="ch-07" class="switch-btn">INPUT 7</label></li>
+          <li><label for="ch-08" class="switch-btn">INPUT 8</label></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- PROCESSING VIEWPORT DISPLAY -->
+    <main class="console-viewport">
+      
+      <article class="telemetry-block block-01">
+        <h1 class="telemetry-title">PRE-AMP DRIVER STAGE 1</h1>
+        <p>Telemetry data stream channel 01 fully operational. Solid-state discrete component saturation circuits engaged. The asymmetric multi-stage mechanical latching chassis guarantees linear layout calculations, optimizing desktop rendering pipes for continuous hardware emulation speeds.</p>
+      </article>
+
+      <article class="telemetry-block block-02">
+        <h1 class="telemetry-title">TUBE EQUALIZER STAGE 2</h1>
+        <p>Telemetry data stream channel 02 fully operational. Passive inductors and high-voltage vacuum tube simulation grids loaded. Long-form engineering metrics preserve consistent justified column geometry, preventing unwanted text rendering overflow on compact display segments.</p>
+      </article>
+
+      <article class="telemetry-block block-03">
+        <h1 class="telemetry-title">OPTICAL COMPRESSOR STAGE 3</h1>
+        <p>Telemetry data stream channel 03 fully operational. Electro-luminescent gain reduction circuits tracking main bus matrix feeds. Interface layout structures adapt fluidly via clamp mathematics, decoupling the visual chassis rules from script evaluation constraints.</p>
+      </article>
+
+      <article class="telemetry-block block-04">
+        <h1 class="telemetry-title">LIMITING PEAK STAGE 4</h1>
+        <p>Telemetry data stream channel 04 operational. Brickwall ceiling protection active at zero-overshoot boundaries. Transient routing networks operate directly on the native design layers, minimizing layout shift and guaranteeing constant rendering framerates.</p>
+      </article>
+
+      <article class="telemetry-block block-05">
+        <h1 class="telemetry-title">HARMONIC EXCITER STAGE 5</h1>
+        <p>Telemetry data stream channel 05 operational. Odd and even phase-aligned distortion coefficients active. Textual presentation maintains strict box density guidelines, delivering technical instrumentation sheets matching vintage hardware documentation specifications.</p>
+      </article>
+
+      <article class="telemetry-block block-06">
+        <h1 class="telemetry-title">TAPE DECK SATURATION STAGE 6</h1>
+        <p>Telemetry data stream channel 06 operational. Magnetic tape bias flux response and vintage head reproduction active. Fully static style declarations maximize system safety margins, completely bypassing main thread parsing blocks for critical host tasks.</p>
+      </article>
+
+      <article class="telemetry-block block-07">
+        <h1 class="telemetry-title">STEREO IMAGER STAGE 7</h1>
+        <p>Telemetry data stream channel 07 operational. Mid-side psychoacoustic spatial enhancement arrays running. Real-time viewport adaptation scales from multi-monitor tracking control boards down to field mobile screens without framework recalculation overhead.</p>
+      </article>
+
+      <article class="telemetry-block block-08">
+        <h1 class="telemetry-title">ANALOG MASTER BUS STAGE 8</h1>
+        <p>Telemetry data stream channel 08 operational. Final stereo summing amplifier rail saturation complete. Mechanical tactile controls map strictly to system-level native selection elements, ensuring perfect structural layout durability under high session stress.</p>
+      </article>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

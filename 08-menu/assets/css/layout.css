@@ -1,0 +1,86 @@
+/* ==========================================================================
+   CHASSIS & PORT POSITIONING (High Sierra Stable Engine)
+   ========================================================================== */
+   .app-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: block;
+    position: relative;
+    background-color: var(--studio-bg);
+  }
+  
+  .scroll-chassis {
+    width: 92%;
+    max-width: 900px;
+    background-color: var(--head-bg-scrolled);
+    border: 1px solid var(--border-scrolled);
+    border-radius: 8px;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+  }
+  
+  .scroll-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-scrolled);
+    padding-bottom: 15px;
+  }
+  
+  /* Mobile Drawer - Fixed Offscreen left */
+  .scroll-nav {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: #0d1017;
+    border-right: 1px solid var(--border-scrolled);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 200;
+    transition: left 0.25s ease-out;
+  }
+  
+  .scroll-strips {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  /* Viewport Stack Box */
+  .manual-layout {
+    position: relative;
+    width: 100%;
+    height: 260px; /* Estabilidade de altura controlada */
+    margin-top: 20px;
+  }
+  
+  /* Overlapping blocks structure */
+  .manual-block {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+    /* Estado Inicial Oculto Seguro */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s linear;
+  }
+  
+  .manual-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  

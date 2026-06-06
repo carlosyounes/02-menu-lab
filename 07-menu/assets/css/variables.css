@@ -1,0 +1,37 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* Cyber Glass & Cyan/Magenta Backlight Palette */
+    --glass-bg: #030407;
+    --glass-surface: rgba(10, 14, 24, 0.45);
+    --glass-border: rgba(0, 240, 255, 0.12);
+    --glass-border-active: rgba(255, 45, 85, 0.4);
+    
+    --laser-cyan: #00f0ff;
+    --laser-magenta: #ff2d55;
+    --cyan-glow: rgba(0, 240, 255, 0.2);
+    --magenta-glow: rgba(255, 45, 85, 0.4);
+    
+    --text-muted: #536475;
+    --text-body: #b8c7d6;
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* System Tokens */
+    --font-size-btn: clamp(0.7rem, 0.6rem + 0.35vw, 0.8rem);
+    --transition-glass: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --transition-drawer: 0.4s cubic-bezier(0.1, 0.9, 0.2, 1);
+  }
+}

@@ -1,0 +1,26 @@
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Vintage Console Slate & Active Cyan LED Fader */
+  --studio-bg: #050608;
+  --head-bg-scrolled: #0e1014;
+  --border-scrolled: #1b1e24;
+  
+  --fader-cyan: #00e5ff;
+  --cyan-glow: rgba(0, 229, 255, 0.35);
+  --text-muted: #606a7c;
+  --text-body: #c5cbd3;
+
+  /* Typography Hierarchy */
+  --font-display: 'Nasalization', system-ui, -apple-system, sans-serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --font-size-btn: 0.72rem;
+  --transition-fader: 0.15s cubic-bezier(0.25, 0.8, 0.25, 1);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 01 - Radio Base</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- AUDIO RACK NAVIGATION -->
+  <nav class="audio-rack">
+    <input type="radio" id="ch-1" name="rack-select" class="rack-input" checked>
+    <input type="radio" id="ch-2" name="rack-select" class="rack-input">
+    <input type="radio" id="ch-3" name="rack-select" class="rack-input">
+    <input type="radio" id="ch-4" name="rack-select" class="rack-input">
+
+    <div class="rack-panel">
+      <!-- Logo using Nasalization font naturally inherited -->
+      <div class="rack-brand">CORE-VU</div>
+      
+      <ul class="rack-menu">
+        <li><label for="ch-1" class="rack-btn">HOME</label></li>
+        <li><label for="ch-2" class="rack-btn">ABOUT</label></li>
+        <li><label for="ch-3" class="rack-btn">SERVICES</label></li>
+        <li><label for="ch-4" class="rack-btn">CONTACT</label></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT BLOCK -->
+  <main class="main-content">
+    <h1 class="main-title">DIGITAL AUDIO WORKSTATION</h1>
+    
+    <div class="text-block">
+      <p>
+        Welcome to the core telemetry interface. This module operates as a deterministic 
+        finite-state machine engineered strictly with HTML5 and CSS3 layers. By eliminating 
+        the JavaScript compilation overhead, the main thread remains fully unblocked, 
+        delivering zero-latency UI rendering and maximum hardware efficiency.
+      </p>
+      <p>
+        The physical layout responds dynamically via fluid typography and mathematical clamping. 
+        All button states are latched directly into the browser's native rendering engine, 
+        mirroring the behavior of high-performance embedded systems and professional studio hardware.
+      </p>
+    </div>
+  </main>
+
+</body>
+</html>

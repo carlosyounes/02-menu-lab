@@ -1,0 +1,164 @@
+@layer components {
+  /* Hide all core engine inputs */
+  .drawer-check, .page-input {
+    display: none;
+  }
+
+  /* Studio Branding */
+  .header-logo {
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 0.9rem + 0.5vw, 1.35rem);
+    color: #ffffff;
+    letter-spacing: 0.15em;
+  }
+
+  /* Title Settings */
+  .content-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 0.9rem + 1.5vw, 1.8rem);
+    color: var(--laser-violet);
+    text-shadow: 0 0 10px var(--laser-glow);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+  }
+
+  /* Hamburger Icon Aesthetics (Pure CSS Lines) */
+  .hamburger-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 4px;
+  }
+
+  .bar-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+    transition: background 0.2s;
+  }
+
+  .bar-icon::before, .bar-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+    transition: transform 0.2s;
+  }
+
+  .bar-icon::before { top: -6px; }
+  .bar-icon::after { bottom: -6px; }
+
+  /* Drawer Trigger close inside mobile overlay */
+  .drawer-close {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--panel-border);
+    text-align: right;
+  }
+
+  /* Hardware Style Buttons */
+  .menu-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    color: var(--text-muted);
+    background-color: var(--studio-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    padding: 0.7rem 1.1rem;
+    display: block;
+    text-align: center;
+    transition: all var(--transition-click);
+  }
+
+  .menu-btn:hover {
+    color: #ffffff;
+    border-color: var(--text-muted);
+  }
+
+  /* ==========================================================================
+     MECÂNICA DO HAMBÚRGUER (CHECKBOX STATE)
+     ========================================================================== */
+  /* When Checkbox is checked -> Push the drawer into the mobile viewport */
+  .drawer-check:checked ~ .main-header .nav-drawer {
+    left: 0;
+  }
+
+  /* Morphing hamburger lines into an 'X' animation when opened */
+  .drawer-check:checked ~ .main-header .hamburger-btn .bar-icon {
+    background-color: transparent;
+  }
+  .drawer-check:checked ~ .main-header .hamburger-btn .bar-icon::before {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .drawer-check:checked ~ .main-header .hamburger-btn .bar-icon::after {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  /* ==========================================================================
+     MECÂNICA DE TRAVAMENTO DE PÁGINA (RADIO STATE)
+     ========================================================================== */
+  #ch-1:checked ~ .main-header .menu-list li:nth-child(1) .menu-btn,
+  #ch-2:checked ~ .main-header .menu-list li:nth-child(2) .menu-btn,
+  #ch-3:checked ~ .main-header .menu-list li:nth-child(3) .menu-btn,
+  #ch-4:checked ~ .main-header .menu-list li:nth-child(4) .menu-btn,
+  #ch-5:checked ~ .main-header .menu-list li:nth-child(5) .menu-btn,
+  #ch-6:checked ~ .main-header .menu-list li:nth-child(6) .menu-btn {
+    color: #ffffff;
+    background-color: var(--panel-light);
+    border-color: var(--laser-violet);
+    box-shadow: 0 0 10px var(--laser-glow);
+    font-weight: bold;
+  }
+
+  #ch-1:checked ~ .content-display .block-ch1,
+  #ch-2:checked ~ .content-display .block-ch2,
+  #ch-3:checked ~ .content-display .block-ch3,
+  #ch-4:checked ~ .content-display .block-ch4,
+  #ch-5:checked ~ .content-display .block-ch5,
+  #ch-6:checked ~ .content-display .block-ch6 {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  /* ==========================================================================
+     DESKTOP ENGINE UPGRADE (Media Query safe conversion back to horizontal row)
+     ========================================================================== */
+  @media (min-width: 48rem) { /* >= 768px (Desktop Layout) */
+    .hamburger-btn, .drawer-close {
+      display: none !important; /* Kill hamburger assets on large screens */
+    }
+
+    .nav-drawer {
+      position: static; /* Back into the header flow */
+      width: auto;
+      height: auto;
+      background-color: transparent;
+      border-right: none;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    .menu-list {
+      flex-direction: row; /* Horizontal alignment for desktop strips */
+      gap: 0.4rem;
+    }
+
+    .menu-btn {
+      padding: 0.5rem 0.9rem;
+    }
+  }
+}

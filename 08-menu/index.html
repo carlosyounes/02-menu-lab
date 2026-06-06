@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 08 - High Sierra Compatible</title>
+
+  <!-- Preload modern font (Supported since Safari 11) -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Classic Parallel Loading -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- MASTER DISPLAY CHASSIS -->
+  <div class="app-wrapper">
+    <div class="scroll-chassis">
+      
+      <!-- Global Drawer Trigger for Mobile Checkbox -->
+      <input type="checkbox" id="scr-drawer-toggle" class="drawer-input">
+
+      <!-- 8-Channel Classic State Machine -->
+      <input type="radio" id="ch-01" name="matrix-strip" class="matrix-radio" checked>
+      <input type="radio" id="ch-02" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-03" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-04" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-05" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-06" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-07" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-08" name="matrix-strip" class="matrix-radio">
+
+      <header class="scroll-head">
+        <div class="scroll-brand">SCROLL-OS</div>
+        
+        <label for="scr-drawer-toggle" class="hbg-trigger" aria-label="Toggle Navigation">
+          <span class="hbg-icon"></span>
+        </label>
+
+        <!-- NAVIGATION STRIP -->
+        <nav class="scroll-nav">
+          <div class="nav-branding">MATRIX ROUTER</div>
+          <label for="scr-drawer-toggle" class="nav-close-btn">✕ CLOSE</label>
+          
+          <ul class="scroll-strips">
+            <li><label for="ch-01" class="scroll-btn">STAGE 1</label></li>
+            <li><label for="ch-02" class="scroll-btn">STAGE 2</label></li>
+            <li><label for="ch-03" class="scroll-btn">STAGE 3</label></li>
+            <li><label for="ch-04" class="scroll-btn">STAGE 4</label></li>
+            <li><label for="ch-05" class="scroll-btn">STAGE 5</label></li>
+            <li><label for="ch-06" class="scroll-btn">STAGE 6</label></li>
+            <li><label for="ch-07" class="scroll-btn">STAGE 7</label></li>
+            <li><label for="ch-08" class="scroll-btn">STAGE 8</label></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- VIEWPORT STACK CONTAINER -->
+      <main class="manual-layout">
+        
+        <article class="manual-block block-01">
+          <h1 class="manual-title">01 / DISCRETE PRE-AMP VECTOR</h1>
+          <p>System operational matrix stage one active. This interface is fully optimized for vintage hardware rendering pipelines. By utilizing raw stack cascading without modern layer isolation rules, the engine guarantees compatibility across older web rendering kits while preserving strict text justification dynamics.</p>
+        </article>
+
+        <article class="manual-block block-02">
+          <h1 class="manual-title">02 / VACUUM INDUCTION CORE</h1>
+          <p>System operational matrix stage two active. High-voltage thermal emission values tracking standard constraints. Long justified content columns preserve technical grid densities. The interface states remain latched directly into system buffers, eliminating framework recalculation lag.</p>
+        </article>
+
+        <article class="manual-block block-03">
+          <h1 class="manual-title">03 / OPTO-ATTENUATOR SIGNAL</h1>
+          <p>System operational matrix stage three active. Dynamic photo-resistive elements balancing line signals. Structural component sizing updates organically via basic sizing principles, entirely isolating the presentation chassis from processing spikes.</p>
+        </article>
+
+        <article class="manual-block block-04">
+          <h1 class="manual-title">04 / BRICKWALL LIMITER THRESHOLD</h1>
+          <p>System operational matrix stage four active. Absolute digital ceiling protection configured at zero overshoot rails. Real-time box bounding calculations are processed smoothly by older GPUs, maintaining perfect geometric balance.</p>
+        </article>
+
+        <article class="manual-block block-05">
+          <h1 class="manual-title">05 / EQUALIZATION COEFFICIENTS</h1>
+          <p>System operational matrix stage five active. Multi-band parametric filter nodes engaged. Technical manual block structures retain absolute justification density, providing clear geometric instrumentation sheets matching legacy device styling.</p>
+        </article>
+
+        <article class="manual-block block-06">
+          <h1 class="manual-title">06 / FLUX POLARIZATION BIAS</h1>
+          <p>System operational matrix stage six active. Magnetic tape saturation simulation operational. Static styling frameworks deliver maximum data safety, bypassing main thread bottlenecks for parallel background tasks.</p>
+        </article>
+
+        <article class="manual-block block-07">
+          <h1 class="manual-title">07 / IMAGING SPATIAL MATRIX</h1>
+          <p>System operational matrix stage seven active. Mid-side psychoacoustic stereo dispersion matrices monitoring core buses. Viewport scaling transitions smoothly across high-resolution desktop screens down to early mobile displays.</p>
+        </article>
+
+        <article class="manual-block block-08">
+          <h1 class="manual-title">08 / SUMMING BUS AMPLITUDE</h1>
+          <p>System operational matrix stage eight active. Final line-level current summation rails saturated. Navigational links utilize native state mapping, executing deterministic telemetry positioning under light hardware environments.</p>
+        </article>
+
+      </main>
+
+    </div>
+  </div>
+
+</body>
+</html>

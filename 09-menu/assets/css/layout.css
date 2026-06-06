@@ -1,0 +1,86 @@
+.app-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: block;
+  background-color: var(--studio-bg);
+  position: relative;
+}
+
+/* Header fixo no topo da janela */
+.scroll-chassis {
+  width: 100%;
+  background-color: var(--head-bg-scrolled);
+  border-bottom: 2px solid var(--border-scrolled);
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 500;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.scroll-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* Painel móvel que desliza do topo contendo a linha de faders */
+.scroll-nav {
+  position: fixed;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: auto;
+  background-color: #0b0c0f;
+  border-bottom: 2px solid var(--fader-cyan);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 400;
+  transition: top 0.25s ease-out;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+/* Faders horizontais lado a lado (Mesma física no mobile e desktop) */
+.scroll-strips {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  overflow-x: auto; /* Permite rolar de lado no celular se a tela for muito pequena */
+  padding: 10px 0;
+}
+
+/* Viewport de texto centralizado */
+.manual-layout {
+  position: relative;
+  max-width: 750px;
+  width: 90%;
+  margin: 180px auto 40px; /* Espaço seguro para não misturar com o fader */
+  height: 280px;
+}
+
+.manual-block {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s linear;
+}
+
+.manual-block p {
+  font-family: var(--font-body);
+  color: var(--text-body);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: justify;
+}

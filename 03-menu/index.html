@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 03 - Asymmetric Console</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- INDUSTRIAL CONSOLE CHASSIS -->
+  <div class="console-chassis">
+    
+    <!-- State Machine inputs (Hidden telemetry controls) -->
+    <input type="radio" id="console-ch1" name="console-group" class="console-input" checked>
+    <input type="radio" id="console-ch2" name="console-group" class="console-input">
+    <input type="radio" id="console-ch3" name="console-group" class="console-input">
+    <input type="radio" id="console-ch4" name="console-group" class="console-input">
+
+    <!-- MASTER CONTROL MODULE (Sidebar on Desktop, Topbar on Mobile) -->
+    <header class="console-master">
+      <div class="console-logo">SSL-9K</div>
+      
+      <ul class="console-menu">
+        <li><label for="console-ch1" class="console-btn">CH-01</label></li>
+        <li><label for="console-ch2" class="console-btn">CH-02</label></li>
+        <li><label for="console-ch3" class="console-btn">CH-03</label></li>
+        <li><label for="console-ch4" class="rack-btn console-btn">CH-04</label></li>
+      </ul>
+    </header>
+
+    <!-- MAIN DISPLAY MODULE -->
+    <main class="console-display">
+      
+      <!-- Channel 01 Content -->
+      <article class="console-block block-ch1">
+        <h1 class="console-title">MASTER BUS MATRIX</h1>
+        <p>
+          Telemetry output activated for channel one. This architecture executes an 
+          asymmetric multi-column layout grid. On high-resolution monitoring screens, 
+          the interface decouples control strips into a dedicated processing sidebar, 
+          retaining structural balance and perfect typographic alignment across the grid plane.
+        </p>
+      </article>
+
+      <!-- Channel 02 Content -->
+      <article class="console-block block-ch2">
+        <h1 class="console-title">FREQUENCY PARAMETERS</h1>
+        <p>
+          Dynamic equalization modules are currently online. Layout calculation is 
+          entirely native, bypassing script parsing cycles to secure instant layout paint 
+          operations. Long technical descriptions preserve crisp readability and justified 
+          geometry, adhering strictly to professional analog hardware documentation.
+        </p>
+      </article>
+
+      <!-- Channel 03 Content -->
+      <article class="console-block block-ch3">
+        <h1 class="console-title">DYNAMIC RATIO STAGE</h1>
+        <p>
+          VCA compression circuits simulated through state-locked interface tokens. 
+          The structural conversion from desktop split-pane layout to mobile vertical 
+          stack occurs automatically via flexural box sizing, eliminating media query cascading 
+          rules and preventing structural rendering reflow under heavy processing.
+        </p>
+      </article>
+
+      <!-- Channel 04 Content -->
+      <article class="console-block block-ch4">
+        <h1 class="console-title">OUTPUT COUPLING</h1>
+        <p>
+          Final line-level impedance matching complete. The user interaction remains deterministic, 
+          governed by physical hardware selection states emulated via native radio arrays. 
+          Zero overhead execution ensures full frame-rate fluid responsiveness, protecting 
+          system resources for parallel real-time audio core tasks.
+        </p>
+      </article>
+
+    </main>
+    
+  </div>
+
+</body>
+</html>

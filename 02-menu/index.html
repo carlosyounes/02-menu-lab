@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 02 - OLED Display</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- OLED DISPLAY CONTAINER -->
+  <div class="oled-interface">
+    
+    <nav class="oled-nav">
+      <!-- Hardware State Machine (Exclusive selection group) -->
+      <input type="radio" id="menu-ch1" name="oled-group" class="oled-input" checked>
+      <input type="radio" id="menu-ch2" name="oled-group" class="oled-input">
+      <input type="radio" id="menu-ch3" name="oled-group" class="oled-input">
+      <input type="radio" id="menu-ch4" name="oled-group" class="oled-input">
+
+      <div class="oled-header">
+        <div class="oled-logo">OLED-OS</div>
+        
+        <ul class="oled-menu">
+          <li><label for="menu-ch1" class="oled-btn">HOME</label></li>
+          <li><label for="menu-ch2" class="oled-btn">ABOUT</label></li>
+          <li><label for="menu-ch3" class="oled-btn">SERVICES</label></li>
+          <li><label for="menu-ch4" class="oled-btn">CONTACT</label></li>
+        </ul>
+      </div>
+
+      <!-- MAIN CONTENT BLOCKS (Switched via Radio State above) -->
+      <main class="oled-content">
+        
+        <!-- Block 1: Home -->
+        <article class="content-block block-home">
+          <h1 class="content-title">SYSTEM MATRIX INTERFACE</h1>
+          <p>
+            Welcome to the OLED emulator terminal. This environment demonstrates a pure 
+            CSS content switcher operating without a single line of script compilation. 
+            The layout structure adapts fluidly across various viewpoint matrices while 
+            retaining absolute symmetry and pixel-perfect text justification.
+          </p>
+        </article>
+
+        <!-- Block 2: About -->
+        <article class="content-block block-about">
+          <h1 class="content-title">HARDWARE SPECIFICATIONS</h1>
+          <p>
+            Engineered for high-performance embedded web applications, this module 
+            leverages CSS Grid architecture to build virtual layout chassis. By decoupling 
+            the design logic into native browser rendering layers, we achieve maximum data 
+            throughput and completely eliminate layout recalculation lag.
+          </p>
+        </article>
+
+        <!-- Block 3: Services -->
+        <article class="content-block block-services">
+          <h1 class="content-title">DSP SIGNAL PROCESSING</h1>
+          <p>
+            Our embedded architecture supports multi-channel real-time audio routing matrix 
+            simulation. Layout components are dynamically sized through clamp mathematics, 
+            ensuring consistent readability and professional instrument panel response 
+            on small mobile viewports up to large monitoring screens.
+          </p>
+        </article>
+
+        <!-- Block 4: Contact -->
+        <article class="content-block block-contact">
+          <h1 class="content-title">TERMINAL COUPLING</h1>
+          <p>
+            Establish direct secure communication with the central signal workstation. 
+            All state transitions are deterministic, latched physically into the user 
+            interaction layer. Zero dependencies, zero analytics bloat, pure hardware-level 
+            execution directly processed by the rendering thread.
+          </p>
+        </article>
+
+      </main>
+    </nav>
+    
+  </div>
+
+</body>
+</html>

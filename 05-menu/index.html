@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 05 - RGB Silicone Pads</title>
+
+  <!-- Preload modern futuristic font before anything else -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Parallel Stylesheet Loading (No @import) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- CONTROLLER PADS INTERFACE -->
+  <div class="controller-chassis">
+    
+    <nav class="pad-interface">
+      <!-- Hardware State Machine Group -->
+      <input type="radio" id="pad-ch1" name="pad-group" class="pad-input" checked>
+      <input type="radio" id="pad-ch2" name="pad-group" class="pad-input">
+      <input type="radio" id="pad-ch3" name="pad-group" class="pad-input">
+      <input type="radio" id="pad-ch4" name="pad-group" class="pad-input">
+
+      <div class="pad-header">
+        <div class="pad-brand">PAD-MATRIX</div>
+        
+        <!-- Silicone MIDI Pads Layout -->
+        <ul class="pad-menu">
+          <li><label for="pad-ch1" class="pad-btn pad-btn--red"><span>PAD 1</span></label></li>
+          <li><label for="pad-ch2" class="pad-btn pad-btn--amber"><span>PAD 2</span></label></li>
+          <li><label for="pad-ch3" class="pad-btn pad-btn--green"><span>PAD 3</span></label></li>
+          <li><label for="pad-ch4" class="pad-btn pad-btn--blue"><span>PAD 4</span></label></li>
+        </ul>
+      </div>
+
+      <!-- HARDWARE SCREEN VIEWPORT -->
+      <main class="pad-display">
+        
+        <article class="pad-block block-ch1">
+          <h1 class="pad-title title--red">RED SEQUENCER CORE</h1>
+          <p>Telemetry output channel 01 active. Independent RGB channel assignment complete. Silicone tactile hardware emulated using multiple nested element shading layers. Text alignment parameters ensure strict data justification across the virtual chassis monitor plane.</p>
+        </article>
+
+        <article class="pad-block block-ch2">
+          <h1 class="pad-title title--amber">AMBER DYNAMICS STAGE</h1>
+          <p>Telemetry output channel 02 active. Real-time amplitude envelope modeling triggered via exclusive state mechanics. Internal browser rendering thread bypasses scripting dependencies entirely, maintaining instant hardware execution states under heavy processing.</p>
+        </article>
+
+        <article class="pad-block block-ch3">
+          <h1 class="pad-title title--green">GREEN MATRIX ROUTING</h1>
+          <p>Telemetry output channel 03 active. DSP signal tracking matrix online. Grid layouts auto-collapse based on spatial volumetric boundaries, preserving baseline readability and perfect structural positioning on phone displays and studio master consoles alike.</p>
+        </article>
+
+        <article class="pad-block block-ch4">
+          <h1 class="pad-title title--blue">BLUE FREQUENCY BUS</h1>
+          <p>Telemetry output channel 04 active. Multi-band feedback summing network operational. Tactile interaction remains fully deterministic, bound to system-level state engines. Dedicated memory allocation provides continuous frame-rate performance for critical tasks.</p>
+        </article>
+
+      </main>
+    </nav>
+    
+  </div>
+
+</body>
+</html>

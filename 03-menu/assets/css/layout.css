@@ -1,0 +1,73 @@
+@layer layout {
+  .console-chassis {
+    width: 100%;
+    min-height: 100vh;
+    padding: clamp(0.5rem, 2vh, 1.5rem);
+    display: flex;
+    flex-wrap: wrap; /* Engine responsiva automática */
+    gap: 1rem;
+    align-content: center;
+    justify-content: center;
+  }
+
+  /* Master Strip (Sidebar Design) */
+  .console-master {
+    background-color: var(--panel-dark);
+    border: 2px solid var(--panel-border);
+    border-radius: 6px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    
+    /* Regra chave: Ocupa 230px de largura fixa se houver espaço (Desktop).
+       Se a tela comprimir para menos de 700px no total, ele ganha 100% de largura (Mobile) */
+    flex-basis: clamp(230px, (700px - 100%) * 999, 100%);
+    flex-grow: 1;
+  }
+
+  /* Menu Layout - Adapts from vertical (Desktop) to horizontal row (Mobile) */
+  .console-menu {
+    display: flex;
+    flex-direction: var(--menu-direction, column);
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  /* Display Panel Module */
+  .console-display {
+    background-color: var(--panel-light);
+    border: 2px solid var(--panel-border);
+    border-radius: 6px;
+    padding: clamp(1.2rem, 4vh, 3rem);
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 280px;
+    
+    /* Ocupa o espaço restante da tela ao lado da barra lateral */
+    flex-basis: 400px;
+    flex-grow: 999; 
+  }
+
+  /* Content Stacking Overlap Grid */
+  .console-block {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(10px); /* Entrada com deslocamento lateral sutil */
+    transition: opacity var(--transition-mechanical), transform var(--transition-mechanical);
+  }
+
+  .console-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.15rem);
+    line-height: 1.65;
+    text-align: justify;
+  }
+}

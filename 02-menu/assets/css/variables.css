@@ -1,0 +1,36 @@
+/* CSS Layers Definition */
+@layer resets, tokens, layout, components;
+
+/* ==========================================================================
+   FONT REGISTRATION (Path calculated relative to assets/css/ directory)
+   ========================================================================= */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('../fonts/nasalization.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer tokens {
+  :root {
+    /* OLED Deep Black & Cyber Green Matrix Palette */
+    --oled-bg: #000000;
+    --oled-surface: #0a0c0a;
+    --oled-border: #142014;
+    --matrix-green: #00ff66;
+    --matrix-glow: rgba(0, 255, 102, 0.25);
+    --text-muted: #557766;
+    --text-body: #a8bfa8; /* Highly readable matrix text */
+
+    /* Typography Hierarchy */
+    --font-display: 'Nasalization', system-ui, -apple-system, sans-serif;
+    --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+    /* Fluid Tokens */
+    --font-size-btn: clamp(0.75rem, 0.65rem + 0.35vw, 0.875rem);
+    --space-interface: clamp(1rem, 4vh, 3rem) clamp(1rem, 5vw, 4rem);
+    
+    --transition-oled: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

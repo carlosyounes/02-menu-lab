@@ -1,0 +1,246 @@
+/* ==========================================================================
+     10-MENU: DEFINITIVE HARDWARE CALIBRATION (Firefox Legacy Safe) - PART 1
+   ========================================================================== */
+   .drawer-input, .matrix-radio {
+    display: none !important;
+  }
+  
+  /* Brands and Text Markings - Nasalization Inherited */
+  .scroll-brand {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: #ffffff;
+    letter-spacing: 0.15em;
+    text-shadow: -1px -1px 0 #000;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  
+  .nav-branding {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border-scrolled);
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+    display: block;
+  }
+  
+  .manual-title {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--vu-green);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+  }
+  
+  /* Pure CSS Hamburger Button Trigger */
+  .hbg-trigger {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: 0 auto; 
+  }
+  
+  .hbg-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+  }
+  .hbg-icon::before, .hbg-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+  }
+  .hbg-icon::before { top: -6px; }
+  .hbg-icon::after { bottom: -6px; }
+  
+  .nav-close-btn {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    color: var(--vu-red);
+    cursor: pointer;
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  /* ==========================================================================
+       MOBILE CORE: SAFE VERTICAL COLUMN MATRIX
+     ========================================================================== */
+  .scroll-btn {
+    font-family: var(--font-display);
+    font-size: var(--font-size-btn);
+    color: var(--text-muted);
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    padding: 8px 16px;
+    background-color: #111317;
+    border: 1px solid var(--border-scrolled);
+    border-radius: 4px;
+  }
+  
+  .vu-meter {
+    width: 50px; 
+    height: 6px;
+    background-color: #060709;
+    border-radius: 2px;
+    position: relative;
+    display: block;
+  }
+  
+  .vu-bar {
+    width: 0%; 
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 1px;
+    display: block;
+    transition: width var(--transition-vu);
+  }
+  
+  /* Mobile Top Drawer Latching Gate */
+  #scr-drawer-toggle:checked ~ .scroll-chassis .scroll-nav {
+    display: block !important;
+  }
+  
+  .scroll-strips {
+    display: flex;
+    flex-direction: column !important; 
+    gap: 8px;
+    width: 100%;
+  }
+  
+
+  /* ==========================================================================
+     10-MENU: DEFINITIVE HARDWARE CALIBRATION (Firefox Legacy Safe) - PART 2
+   ========================================================================== */
+
+/* Mobile Active Button Text Colors */
+#ch-01:checked ~ .scroll-chassis .btn-01 { color: #ffffff !important; }
+#ch-02:checked ~ .scroll-chassis .btn-02 { color: #ffffff !important; }
+#ch-03:checked ~ .scroll-chassis .btn-03 { color: #ffffff !important; }
+#ch-04:checked ~ .scroll-chassis .btn-04 { color: #ffffff !important; }
+#ch-05:checked ~ .scroll-chassis .btn-05 { color: #ffffff !important; }
+#ch-06:checked ~ .scroll-chassis .btn-06 { color: #ffffff !important; }
+#ch-07:checked ~ .scroll-chassis .btn-07 { color: #ffffff !important; }
+#ch-08:checked ~ .scroll-chassis .btn-08 { color: #ffffff !important; }
+
+/* Mobile Horizontal LED Backlight Ignition */
+#ch-01:checked ~ .scroll-chassis .btn-01 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-02:checked ~ .scroll-chassis .btn-02 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-03:checked ~ .scroll-chassis .btn-03 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-04:checked ~ .scroll-chassis .btn-04 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-05:checked ~ .scroll-chassis .btn-05 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-06:checked ~ .scroll-chassis .btn-06 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-07:checked ~ .scroll-chassis .btn-07 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+#ch-08:checked ~ .scroll-chassis .btn-08 .vu-bar { width: 100% !important; background: linear-gradient(90deg, var(--vu-green) 0%, var(--vu-amber) 65%, var(--vu-red) 100%) !important; box-shadow: 0 0 6px var(--vu-green) !important; }
+
+/* Signal Output Routing to Viewport Screens */
+#ch-01:checked ~ .manual-layout .block-01 { opacity: 1 !important; visibility: visible !important; }
+#ch-02:checked ~ .manual-layout .block-02 { opacity: 1 !important; visibility: visible !important; }
+#ch-03:checked ~ .manual-layout .block-03 { opacity: 1 !important; visibility: visible !important; }
+#ch-04:checked ~ .manual-layout .block-04 { opacity: 1 !important; visibility: visible !important; }
+#ch-05:checked ~ .manual-layout .block-05 { opacity: 1 !important; visibility: visible !important; }
+#ch-06:checked ~ .manual-layout .block-06 { opacity: 1 !important; visibility: visible !important; }
+#ch-07:checked ~ .manual-layout .block-07 { opacity: 1 !important; visibility: visible !important; }
+#ch-08:checked ~ .manual-layout .block-08 { opacity: 1 !important; visibility: visible !important; }
+
+/* Adaptive Active Section Title Glows */
+#ch-01:checked ~ .manual-layout .block-01 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-02:checked ~ .manual-layout .block-02 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-03:checked ~ .manual-layout .block-03 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-04:checked ~ .manual-layout .block-04 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-05:checked ~ .manual-layout .block-05 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-06:checked ~ .manual-layout .block-06 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-07:checked ~ .manual-layout .block-07 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+#ch-08:checked ~ .manual-layout .block-08 .manual-title { color: var(--vu-amber) !important; text-shadow: 0 0 8px rgba(255, 149, 0, 0.2) !important; }
+
+/* ==========================================================================
+     DESKTOP MEDIA UPGRADE (Firefox 2011 Safe Reflow Restorations)
+   ========================================================================== */
+   @media (min-width: 60rem) {
+    .hbg-trigger, .nav-close-btn, .nav-branding {
+      display: none !important;
+    }
+  
+    .scroll-brand {
+      text-align: left !important;
+      margin-bottom: 0 !important;
+    }
+  
+    /* Restores the flat navigation wrapper flow */
+    .scroll-nav {
+      display: block !important; 
+      width: auto !important;
+      height: auto !important;
+      background-color: transparent !important;
+      padding: 0 !important;
+    }
+  
+    /* Restores the horizontal rack strips alignment side-by-side */
+    .scroll-strips {
+      flex-direction: row !important;
+      gap: 16px !important;
+    }
+  
+    /* Restores pristine vertical audio console knobs architecture */
+    .scroll-btn {
+      flex-direction: column !important; 
+      font-size: var(--font-size-btn) !important;
+      background-color: transparent !important;
+      border: none !important;
+      padding: 5px !important;
+      width: auto !important;
+    }
+  
+    .vu-meter {
+      width: 6px !important;
+      height: 45px !important; /* Long vertical level strip track activated */
+      background-color: #060709 !important;
+    }
+  
+    .vu-bar {
+      width: 100% !important;
+      height: 0% !important; /* Resets mobile width layout boundaries */
+      top: auto !important;
+      bottom: 0 !important;
+      transition: height var(--transition-vu);
+    }
+  
+    /* MASTER VERTICAL LED SPECTRUM ILLUMINATION (Desktop Active State) 
+       CORRIGIDO: Agora incluindo .scroll-chassis na rota do seletor */
+    #ch-01:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(1) .vu-bar,
+    #ch-02:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(2) .vu-bar,
+    #ch-03:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(3) .vu-bar,
+    #ch-04:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(4) .vu-bar,
+    #ch-05:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(5) .vu-bar,
+    #ch-06:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(6) .vu-bar,
+    #ch-07:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(7) .vu-bar,
+    #ch-08:checked ~ .scroll-chassis .scroll-head .scroll-nav .scroll-strips li:nth-child(8) .vu-bar {
+      height: 100% !important;
+      width: 100% !important;
+      /* Vertically aligned triple segment level gradient: Green -> Amber -> Red */
+      background: linear-gradient(180deg, var(--vu-red) 0%, var(--vu-amber) 35%, var(--vu-green) 70%) !important;
+      box-shadow: 0 0 8px var(--vu-glow) !important;
+    }
+  }
+  

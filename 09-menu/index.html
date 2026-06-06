@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Menu 09 - Console Faders</title>
+
+  <!-- Preload modern font -->
+  <link rel="preload" href="./assets/fonts/nasalization.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Classic Parallel Loading -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+</head>
+<body>
+
+  <!-- MASTER CONSOLE CHASSIS -->
+  <div class="app-wrapper">
+    <div class="scroll-chassis">
+      
+      <!-- Global Drawer Trigger for Mobile -->
+      <input type="checkbox" id="scr-drawer-toggle" class="drawer-input">
+
+      <!-- 8-Channel Analog State Machine -->
+      <input type="radio" id="ch-01" name="matrix-strip" class="matrix-radio" checked>
+      <input type="radio" id="ch-02" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-03" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-04" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-05" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-06" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-07" name="matrix-strip" class="matrix-radio">
+      <input type="radio" id="ch-08" name="matrix-strip" class="matrix-radio">
+
+      <header class="scroll-head">
+        <div class="scroll-brand">NEVE-88X</div>
+        
+        <label for="scr-drawer-toggle" class="hbg-trigger" aria-label="Toggle Navigation Console">
+          <span class="hbg-icon"></span>
+        </label>
+
+        <!-- FLOATING NAVIGATION STRIP -->
+        <nav class="scroll-nav">
+          <div class="nav-branding">SUMMING BUS</div>
+          <label for="scr-drawer-toggle" class="nav-close-btn">✕ CLOSE</label>
+          
+          <ul class="scroll-strips">
+            <li><label for="ch-01" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 1</span></label></li>
+            <li><label for="ch-02" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 2</span></label></li>
+            <li><label for="ch-03" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 3</span></label></li>
+            <li><label for="ch-04" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 4</span></label></li>
+            <li><label for="ch-05" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 5</span></label></li>
+            <li><label for="ch-06" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 6</span></label></li>
+            <li><label for="ch-07" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 7</span></label></li>
+            <li><label for="ch-08" class="scroll-btn"><span class="fader-track"><span class="fader-cap"></span></span><span class="fader-label">CH 8</span></label></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- VIEWPORT DISPLAY CHASSIS -->
+      <main class="manual-layout">
+        
+        <article class="manual-block block-01">
+          <h1 class="manual-title">01 / LINE INPUT TRANSFORMER</h1>
+          <p>Console signal channel 01 active. Harmonic iron core drive simulation engaged. The layout calculations operate on legacy linear execution pipelines, maximizing execution safety and providing native text justification matrices across older GPU kits.</p>
+        </article>
+
+        <article class="manual-block block-02">
+          <h1 class="manual-title">02 / CONTINUOUS ENVELOPE SHAPER</h1>
+          <p>Console signal channel 02 active. Real-time attack and release voltage curves loaded into the structural interface memory. Long paragraphs protect the technical geometric grid balance, ensuring absolute legibility on high-resolution monitoring desks.</p>
+        </article>
+
+        <article class="manual-block block-03">
+          <h1 class="manual-title">03 / VARIABLE OPTICAL REDUCTION</h1>
+          <p>Console signal channel 03 active. Attenuation thresholds matching precise discrete hardware specifications. Sizing variables decouple presentation layers from background parsing processing blocks, guaranteeing instant static screen switches.</p>
+        </article>
+
+        <article class="manual-block block-04">
+          <h1 class="manual-title">04 / ULTRA BRICKWALL CLIPPER</h1>
+          <p>Console signal channel 04 active. Peak transient limiting operational at maximum rail tolerances. Interface box structures prevent reflow and variance anomalies during telemetry latch adjustments, protecting computing cycles for primary audio streams.</p>
+        </article>
+
+        <article class="manual-block block-05">
+          <h1 class="manual-title">05 / PARAMETRIC EQUALIZATION</h1>
+          <p>Console signal channel 05 active. Bell and shelving filter coefficients tracking active data points. Text flow presentation models ensure unified block density matching high-end hardware operation manuals.</p>
+        </article>
+
+        <article class="manual-block block-06">
+          <h1 class="manual-title">06 / MAGNETIC TAPE DECK BIAS</h1>
+          <p>Console signal channel 06 active. High-bias tape flux modeling active. Fully static design rules maximize execution thread stability, bypassing complex layout rendering recalculation lags entirely.</p>
+        </article>
+
+        <article class="manual-block block-07">
+          <h1 class="manual-title">07 / PSYCHOACOUSTIC IMAGER</h1>
+          <p>Console signal channel 07 active. Mid-side matrix stereo field balance tracking active monitoring feeds. Viewport structure transformations scale natively from giant display monitors down to legacy smartphone screens.</p>
+        </article>
+
+        <article class="manual-block block-08">
+          <h1 class="manual-title">08 / FINAL RE-AMP SUMMING</h1>
+          <p>Console signal channel 08 active. Summing amplifier circuit saturation operating at nominal boundaries. State switching engines map physically to legacy browser elements, providing extreme layout durability under session stress.</p>
+        </article>
+
+      </main>
+
+    </div>
+  </div>
+
+</body>
+</html>

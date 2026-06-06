@@ -1,0 +1,58 @@
+@layer layout {
+  .audio-rack {
+    width: 100%;
+    padding: clamp(0.5rem, 2vh, 1.5rem);
+  }
+
+  .rack-panel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-panel);
+  }
+
+  /* Mobile-first layout: collapses automatically without media queries if screen < 560px */
+  .rack-menu {
+    display: flex;
+    gap: 0.5rem;
+    flex-basis: clamp(290px, (560px - 100%) * 999, 100%);
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  /* Structural positioning for the new content elements */
+  .main-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: clamp(2rem, 8vh, 5rem) clamp(1rem, 5vw, 2.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 3vh, 2rem);
+  }
+
+  /* Fluid typography for the H1 Title */
+  .main-title {
+    font-size: clamp(1.4rem, 1rem + 2vw, 2.5rem);
+    color: var(--led-on);
+    text-shadow: 0 0 15px var(--led-glow);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+  }
+
+  /* Text Block formatting and readability adjustment */
+  .text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .text-block p {
+    color: var(--text-muted);
+    font-size: clamp(0.9rem, 0.8rem + 0.3vw, 1.1rem);
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    text-align: justify;
+  }
+}

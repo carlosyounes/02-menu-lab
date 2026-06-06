@@ -1,0 +1,70 @@
+@layer layout {
+  .controller-chassis {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: clamp(0.5rem, 2vh, 1.5rem);
+  }
+
+  .pad-interface {
+    width: 100%;
+    max-width: 850px;
+    background-color: var(--chassis-dark);
+    border: 2px solid var(--chassis-border);
+    border-radius: 8px;
+    padding: clamp(1rem, 3vh, 2rem);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.5rem, 5vh, 3.5rem);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.02), 0 12px 35px rgba(0,0,0,0.7);
+  }
+
+  .pad-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--chassis-border);
+    padding-bottom: 1.2rem;
+  }
+
+  /* Responsive pad array layout with zero media queries */
+  .pad-menu {
+    display: flex;
+    gap: 0.75rem;
+    flex-basis: clamp(290px, (540px - 100%) * 999, 100%);
+    flex-grow: 1;
+    justify-content: flex-end;
+  }
+
+  /* Display Engine Container */
+  .pad-display {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 200px;
+  }
+
+  /* Content Block Stacking Stack */
+  .pad-block {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.98);
+    transition: opacity var(--transition-silicone), transform var(--transition-silicone);
+  }
+
+  .pad-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: clamp(0.95rem, 0.85rem + 0.35vw, 1.15rem);
+    line-height: 1.65;
+    text-align: justify;
+  }
+}

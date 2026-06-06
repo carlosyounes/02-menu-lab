@@ -1,0 +1,79 @@
+/* ==========================================================================
+   DYNAMIC CHASSIS FLOW (Firefox Legacy Bulletproof Layout)
+   ========================================================================== */
+
+   .app-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--studio-bg);
+    padding: 20px;
+    position: relative;
+  }
+  
+  /* O console agora é uma caixa normal no topo. Ela ocupa o espaço dela e o texto vem abaixo */
+  .scroll-chassis {
+    width: 94%;
+    max-width: 950px;
+    background-color: var(--head-bg-scrolled);
+    border: 1px solid var(--border-scrolled);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 0 auto 30px auto; /* 30px de margem na base empurra o texto para baixo naturalmente */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  }
+  
+  .scroll-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Painel móvel que expande em fluxo vertical puro (Firefox Safe) */
+  .scroll-nav {
+    display: none; /* Oculto por padrão no mobile */
+    width: 100%;
+    background-color: #08090c;
+    padding-top: 15px;
+  }
+  
+  /* Linha horizontal estável para os botões e VUs */
+  .scroll-strips {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+  }
+  
+  /* THE CENTERING ENGINE: Caixa estável para centralização horizontal do conteúdo */
+  .manual-layout {
+    position: relative;
+    max-width: 750px;
+    width: 90%;
+    margin: 0 auto;
+    height: 280px; /* Mantém a janela estável para o absoluto interno */
+  }
+  
+  /* Elementos sobrepostos no mesmo lugar (Usa o centro horizontal e opacidade limpa) */
+  .manual-block {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+    /* Estado Inicial Oculto */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s linear;
+  }
+  
+  .manual-block p {
+    font-family: var(--font-body);
+    color: var(--text-body);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    text-align: justify;
+  }
+  
